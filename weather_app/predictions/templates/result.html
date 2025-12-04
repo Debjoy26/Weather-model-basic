@@ -1,0 +1,31 @@
+<!-- predictions/templates/result.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast Result</title>
+</head>
+<body>
+    <h1>Weather Forecast for {{ form.cleaned_data.date }}</h1>
+    <table>
+        <tr>
+            <td>Temperature</td>
+            <td>{{ forecast_data.temperature }}</td>
+        </tr>
+        <tr>
+            <td>Dew Point</td>
+            <td>{{ forecast_data.dew_point }}</td>
+        </tr>
+        <tr>
+            <td>Humidity</td>
+            <td>{{ forecast_data.humidity }}</td>
+        </tr>
+        <tr>
+            <td>Wind Speed</td>
+            <td>{{ forecast_data.wind_speed }}</td>
+        </tr>
+    </table>
+    <a href="/">Go back</a>
+</body>
+</html>
